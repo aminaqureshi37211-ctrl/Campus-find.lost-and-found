@@ -1,0 +1,13 @@
+/* =========================================================
+   CampusFind – Stylesheet entry point
+   Each module below is plain CSS and can be edited on its own.
+   ========================================================= */
+
+@import "./styles/base.css";
+@import "./styles/forms.css";
+@import "./styles/landing.css";
+@import "./styles/auth.css";
+@import "./styles/shell.css";
+@import "./styles/items.css";
+@import "./styles/claims.css";
+@import "./styles/admin.css";

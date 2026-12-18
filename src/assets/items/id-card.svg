@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Student ID card illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef4ff"/>
+      <stop offset="1" stop-color="#d7e4fb"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f1f6fd"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b2545"/>
+      <stop offset="1" stop-color="#1f6fb2"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-20%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#12365f" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="112" cy="104" r="104" fill="#38a3e8" opacity=".14"/>
+  <circle cx="548" cy="398" r="128" fill="#f59e0b" opacity=".12"/>
+  <g fill="#0b2545" opacity=".1">
+    <circle cx="506" cy="84" r="5"/><circle cx="532" cy="84" r="5"/><circle cx="558" cy="84" r="5"/>
+    <circle cx="506" cy="110" r="5"/><circle cx="532" cy="110" r="5"/><circle cx="558" cy="110" r="5"/>
+  </g>
+  <path d="M284 0 C300 54 322 80 352 108" fill="none" stroke="#1f6fb2" stroke-width="18" stroke-linecap="round"/>
+  <path d="M284 0 C300 54 322 80 352 108" fill="none" stroke="#57bdf3" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <ellipse cx="320" cy="410" rx="190" ry="22" fill="#0b2545" opacity=".12"/>
+  <g filter="url(#shadow)" transform="rotate(-4 320 260)">
+    <rect x="170" y="106" width="300" height="304" rx="26" fill="url(#card)"/>
+    <path d="M170 132 a26 26 0 0 1 26 -26 h248 a26 26 0 0 1 26 26 v54 h-300z" fill="url(#band)"/>
+    <circle cx="203" cy="146" r="10" fill="#ffb47e"/>
+    <text x="222" y="153" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff" letter-spacing="1.5">CAMPUS UNIVERSITY</text>
+    <rect x="322" y="186" width="122" height="130" rx="16" fill="#dcebfa"/>
+    <circle cx="383" cy="234" r="27" fill="#38a3e8"/>
+    <path d="M340 302 c3 -30 22 -44 43 -44 s40 14 43 44z" fill="#1f6fb2"/>
+    <rect x="198" y="214" width="102" height="12" rx="6" fill="#0b2545"/>
+    <rect x="198" y="238" width="80" height="9" rx="4.5" fill="#a9bdd3"/>
+    <rect x="198" y="260" width="94" height="9" rx="4.5" fill="#c6d5e5"/>
+    <rect x="198" y="282" width="64" height="9" rx="4.5" fill="#c6d5e5"/>
+    <rect x="198" y="326" width="244" height="8" rx="4" fill="#38a3e8" opacity=".3"/>
+    <g fill="#ffb47e">
+      <rect x="198" y="350" width="10" height="32" rx="3"/><rect x="214" y="350" width="4" height="32" rx="2"/>
+      <rect x="224" y="350" width="7" height="32" rx="3"/><rect x="237" y="350" width="3" height="32" rx="1.5"/>
+      <rect x="246" y="350" width="12" height="32" rx="3"/><rect x="264" y="350" width="5" height="32" rx="2.5"/>
+      <rect x="275" y="350" width="8" height="32" rx="3"/><rect x="289" y="350" width="4" height="32" rx="2"/>
+    </g>
+    <circle cx="420" cy="366" r="19" fill="#0b2545" opacity=".08"/>
+    <path d="M411 366 l7 7 13 -14" fill="none" stroke="#0f9f6e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="352" cy="106" r="9" fill="#ffffff" stroke="#1f6fb2" stroke-width="5"/>
+</svg>

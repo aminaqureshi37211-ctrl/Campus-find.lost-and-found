@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Black leather wallet illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf5fb"/>
+      <stop offset="1" stop-color="#cfe6f7"/>
+    </linearGradient>
+    <linearGradient id="wallet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26364c"/>
+      <stop offset="1" stop-color="#0d1b2d"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb47e"/>
+      <stop offset="1" stop-color="#f28c4f"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#12365f" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="520" cy="92" r="92" fill="#ffffff" opacity=".38"/>
+  <circle cx="94" cy="392" r="120" fill="#38a3e8" opacity=".12"/>
+  <g fill="#0b2545" opacity=".1">
+    <circle cx="86" cy="88" r="5"/><circle cx="112" cy="88" r="5"/><circle cx="138" cy="88" r="5"/>
+    <circle cx="86" cy="114" r="5"/><circle cx="112" cy="114" r="5"/><circle cx="138" cy="114" r="5"/>
+  </g>
+  <ellipse cx="320" cy="386" rx="176" ry="24" fill="#0b2545" opacity=".12"/>
+  <g filter="url(#shadow)" transform="rotate(-5 320 260)">
+    <rect x="150" y="148" width="340" height="226" rx="30" fill="url(#card)" transform="rotate(2 320 260)"/>
+    <rect x="150" y="160" width="340" height="226" rx="30" fill="url(#wallet)"/>
+    <rect x="150" y="160" width="340" height="226" rx="30" fill="none" stroke="#3d516e" stroke-width="3"/>
+    <rect x="168" y="270" width="304" height="98" rx="22" fill="#182a41"/>
+    <rect x="168" y="270" width="304" height="44" rx="18" fill="#223751"/>
+    <path d="M180 340 H460" stroke="#51657f" stroke-width="2.5" stroke-dasharray="7 8" stroke-linecap="round"/>
+    <rect x="397" y="300" width="44" height="30" rx="9" fill="#ffb47e"/>
+    <circle cx="419" cy="315" r="6" fill="#0d1b2d"/>
+    <rect x="340" y="134" width="120" height="72" rx="12" fill="#ffffff" transform="rotate(8 400 170)"/>
+    <rect x="340" y="134" width="120" height="22" rx="11" fill="#38a3e8" transform="rotate(8 400 170)"/>
+    <rect x="356" y="178" width="56" height="7" rx="3.5" fill="#c9d8e8" transform="rotate(8 400 170)"/>
+  </g>
+  <g fill="#ffffff" opacity=".8">
+    <path d="M492 190 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6z"/>
+  </g>
+</svg>
